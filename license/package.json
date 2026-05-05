@@ -1,0 +1,17 @@
+{
+  "name": "luxantara-license-bot",
+  "version": "1.0.0",
+  "description": "Luxantara Telegram license generator bot for Supabase and Render",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.18.3"
+  }
+}
